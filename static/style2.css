@@ -1,0 +1,72 @@
+@charset "UTF8";
+
+@media only screen and (1600px <= width <= 1920px){
+/*main/base.html*/
+html,body{
+    margin:0;
+    padding: 0;
+    height: 100%;
+    overflow: scroll;
+}
+.fullscreen_video{
+    position: fixed;
+    inset: 0;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    
+
+}
+#ctn1{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+#ctn2{
+    display: block;
+    position: fixed;
+    top: 0;
+    right: 0;
+    
+
+}
+
+#idiom_box1{
+    display: block;
+    position: fixed;
+    top: 0;
+    right: 130px;
+
+}
+#idiom{
+    display: block;
+}
+#idiom_box2{
+    display: block;
+    position: fixed;
+    top: 0;
+    right: 45px;
+}
+#idiom2{
+    display: block;
+}
+#ctn4{
+    display: block;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    top:10px;
+
+}
+#timer{
+    display: block;
+    text-align: center;
+    width: 100%;
+    
+}
+
+}
